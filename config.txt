@@ -1,0 +1,3 @@
+config.width=800
+config.height=880
+config.maxRange=10
